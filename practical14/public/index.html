@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 14</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-lg rounded-xl p-8 w-full max-w-md">
+    <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Upload Your Resume</h1>
+    <p class="text-center text-gray-500 mb-6">PDF only, max 2MB</p>
+    <form action="/upload" method="POST" enctype="multipart/form-data" class="flex flex-col gap-4">
+      <input type="file" name="resume" accept="application/pdf" required
+        class="border border-gray-300 rounded-md p-2 file:bg-blue-500 file:text-white file:px-4 file:py-2 file:rounded-md file:border-0 hover:file:bg-blue-600" />
+      <button type="submit"
+        class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-md transition">Upload</button>
+    </form>
+    <div id="message" class="mt-4 text-center"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 17</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1><%= buttonText %></h1>
+    <form action="<%= action %>" method="POST">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" value="<%= student.name || '' %>" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" value="<%= student.age || '' %>" required>
+
+      <label for="course">Course:</label>
+      <input type="text" id="course" name="course" value="<%= student.course || '' %>" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" value="<%= student.email || '' %>" required>
+
+      <label for="contact">Contact Number:</label>
+      <input type="text" id="contact" name="contact" value="<%= student.contact || '' %>" required>
+
+      <button type="submit"><%= buttonText %></button>
+    </form>
+    <a href="/" class="back-link">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

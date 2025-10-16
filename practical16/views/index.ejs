@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 16</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <section class="contact-section">
+    <div class="contact-card">
+      <h1>Let’s Get in Touch </h1>
+      <p>I’d love to hear from you! Whether it's a project, a collaboration, or just a friendly hello — send a message below.</p>
+
+      <% if (message) { %>
+        <div class="alert success"><%= message %></div>
+      <% } %>
+
+      <% if (error) { %>
+        <div class="alert error"><%= error %></div>
+      <% } %>
+
+      <form action="/send-email" method="POST" class="contact-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <button type="submit">Send Message ✉️</button>
+      </form>
+
+      <footer>
+        <p>© <%= new Date().getFullYear() %> Sahil Bhosle </p>
+      </footer>
+    </div>
+  </section>
+</body>
+</html>

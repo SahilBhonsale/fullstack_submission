@@ -1,0 +1,90 @@
+/* style.css */
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  font-family: "Comic Sans MS", "Comic Neue", cursive, sans-serif;
+  text-align: center;
+  padding: 50px;
+  color: #333;
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #ff4081;
+  text-shadow: 2px 2px #ffd54f;
+  margin-bottom: 20px;
+}
+
+form {
+  background: #fff3cd;
+  border: 5px solid #ffb74d;
+  border-radius: 25px;
+  padding: 30px;
+  display: inline-block;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+input[type="text"] {
+  width: 200px;
+  padding: 12px;
+  margin: 10px;
+  border: 3px solid #4db6ac;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  text-align: center;
+  background: #e0f7fa;
+}
+
+select {
+  padding: 12px;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  border: 3px solid #81c784;
+  background: #dcedc8;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px 40px;
+  background: #ff80ab;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+  background: #f06292;
+  transform: scale(1.1);
+}
+
+h3 {
+  font-size: 2rem;
+  margin-top: 20px;
+  color: #4caf50;
+  text-shadow: 1px 1px #ffeb3b;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #2196f3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}

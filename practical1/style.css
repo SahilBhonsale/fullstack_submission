@@ -1,0 +1,55 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:rgb(175, 225, 255);
+}
+.container{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+margin-top: 300px;
+}
+h1{
+    font-size: 40px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+button{
+    margin: 20px 20px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: 1px solid #aca8a8;
+    box-shadow: 1px 2px 3px #000;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.5s ease, color 0.3s ease;
+}
+#virat:hover{
+    background-color: indianred;
+  color: #fff;
+}
+#rohit:hover{
+    background-color:cornflowerblue;
+  color: #fff;
+}
+#dhoni:hover{
+    background-color:goldenrod;
+  color: #fff;
+}
+ul{
+    margin-top: 50px;
+}
+li{
+    list-style-type:square;;
+    margin-top: 10px;
+    font-size: 30px;
+    font-style: italic;
+}

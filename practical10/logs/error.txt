@@ -1,0 +1,17 @@
+[2025-10-07 09:12:45] ERROR: Database connection failed - Timeout after 5000ms
+[2025-10-07 09:14:02] WARNING: API rate limit exceeded for user ID 1023
+[2025-10-07 09:15:27] ERROR: Missing environment variable - JWT_SECRET not defined
+[2025-10-07 09:17:45] ERROR: TypeError - Cannot read property 'email' of undefined in userController.js:42
+[2025-10-07 09:20:11] INFO: Retry attempt #2 for job "sendNotifications"
+[2025-10-07 09:22:33] ERROR: MongoNetworkError - Failed to connect to cluster0.mongodb.net:27017
+[2025-10-07 09:24:10] WARNING: Disk space low - only 512MB remaining on /var/logs
+[2025-10-07 09:26:04] ERROR: Unhandled promise rejection in paymentService.js:88
+[2025-10-07 09:28:59] ERROR: ReferenceError - session is not defined in authMiddleware.js:25
+[2025-10-07 09:30:12] INFO: Application restarted successfully after crash recovery
+[2025-10-07 09:35:21] ERROR: FileNotFoundError - config/settings.json not found
+[2025-10-07 09:36:18] ERROR: SyntaxError - Unexpected token < in JSON at position 0 (parsing API response)
+[2025-10-07 09:38:02] ERROR: ValidationError - Required field "email" missing in user signup data
+[2025-10-07 09:40:44] ERROR: EADDRINUSE - Port 8080 already in use by another process
+[2025-10-07 09:45:00] WARNING: Slow query detected (execution time: 2567ms) in ordersCollection
+[2025-10-07 09:50:23] ERROR: OutOfMemoryError - JavaScript heap out of memory
+[2025-10-07 09:55:47] INFO: Log rotation completed successfully
